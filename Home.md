@@ -177,29 +177,77 @@
 - **Description:** Can update product of only own user account [determined by user_name]. Need to provide the product info in the correct json format. All the fields in json format must be given. If [user_name] mismatches with the login user account, it will fail.
 
 ### Delete Product:
-- **Url:** [DELETE] http://192.169.196.162:8080/pos/products/[user_name]/[category_id]
+- **Url:** [DELETE] http://192.169.196.162:8080/pos/products/[user_name]/[product_id]
 - **Permission:** ADMIN
 - **Description:** Can delete product of any user account [determined by user_name]. Need to provide the product id.
 
 ***
 
-- **Url:** [DELETE] http://192.169.196.162:8080/pos/products/[user_name]/[category_id]
+- **Url:** [DELETE] http://192.169.196.162:8080/pos/products/[user_name]/[product_id]
 - **Permission:** POS
 - **Description:** Can delete product to only own user account [determined by user_name]. Need to provide the product id. If [user_name] mismatches with the login user account, it will fail.
 
+## Stock Management:
+### Get Stock Info:
+- **Url:** [GET] http://192.169.196.162:8080/pos/stockdiary
+- **Permission:** ADMIN
+- **Description:** Get all stock info from all users in json format.
 
+***
 
-http://192.169.196.162:8080/pos/categories
-http://192.169.196.162:8080/pos/categories/<user_name>
-http://192.169.196.162:8080/pos/categories/<user_name>/<category_id>
+- **Url:** [GET] http://192.169.196.162:8080/pos/stockdiary/[user_name]
+- **Permission:** ADMIN
+- **Description:** Get all stock info from own account in json format. Admin can view any user's stock info.
 
-http://192.169.196.162:8080/pos/products
-http://192.169.196.162:8080/pos/products/<user_name>
-http://192.169.196.162:8080/pos/products/<user_name>/<product_id>
+***
 
-http://192.169.196.162:8080/pos/stockdiary
-http://192.169.196.162:8080/pos/stockdiary/<user_name>
-http://192.169.196.162:8080/pos/stockdiary/<user_name>/<stock_id>
+- **Url:** [GET] http://192.169.196.162:8080/pos/stockdiary/[user_name]
+- **Permission:** POS, USER
+- **Description:** Get all stock info from own account in json format. If the [user_name] mismatches with the login user account, it will return nothing
+
+### Add New Stock:
+- **Url:** [PUT] http://192.169.196.162:8080/pos/stockdiary/[user_name]
+- **Permission:** ADMIN
+- **Description:** Can add new stock to any user account [determined by user_name]. Need to provide the stock info in the following json format.
+{
+    "appUser": "Administrator",
+    "dateNew": "Sat Sep 10 22:39:33 BDT 2016",
+    "id": "aa6a2071-219a-4e09-9ab7-09e1059ce27f",
+    "location": "0",
+    "price": 200,
+    "product": "23ce9871-b0ba-40ae-986b-62df442d69df",
+    "reason": -1,
+    "units": -1,
+    "userId": 4
+}
+***
+
+- **Url:** [PUT] http://192.169.196.162:8080/pos/stockdiary/[user_name]
+- **Permission:** POS
+- **Description:** Can add new stock to only own user account [determined by user_name]. Need to provide the stock info in the correct json format. If [user_name] mismatches with the login user account, it will fail.
+
+### Update Stock Info:
+- **Url:** [POST] http://192.169.196.162:8080/pos/stockdiary/[user_name]
+- **Permission:** ADMIN
+- **Description:** Can update stock of any user account [determined by user_name]. Need to provide the stock info in the above json format. All the fields in json format must be given.
+
+***
+
+- **Url:** [POST] http://192.169.196.162:8080/pos/stockdiary/[user_name]
+- **Permission:** POS
+- **Description:** Can update stock of only own user account [determined by user_name]. Need to provide the stock info in the correct json format. All the fields in json format must be given. If [user_name] mismatches with the login user account, it will fail.
+
+### Delete Stock:
+- **Url:** [DELETE] http://192.169.196.162:8080/pos/stockdiary/[user_name]/[stock_id]
+- **Permission:** ADMIN
+- **Description:** Can delete stock of any user account [determined by user_name]. Need to provide the stock id.
+
+***
+
+- **Url:** [DELETE] http://192.169.196.162:8080/pos/stockdiary/[user_name]/[stock_id]
+- **Permission:** POS
+- **Description:** Can delete stock to only own user account [determined by user_name]. Need to provide the stock id. If [user_name] mismatches with the login user account, it will fail.
+
 
 
 
