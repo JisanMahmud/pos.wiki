@@ -10,10 +10,14 @@
 # How to Test:
 - Use Postman as client to Test.
 
-# User Role:
-- ADMIN: Read/Write Permissions to all user data and User Management.
-- POS: Read/Write Permissions to only own data.
-- USER: Read Permission to only own data.
+# User Concept:
+## User Account and User ID:
+To access the POS services, user account is must. A user account can have multiple user ids. Suppose James wants 3 user ids for his shop. So There will be a user account named "James" and Under James there will be 3 user id with 3 different passwords.
+
+## User Role:
+- **ADMIN:** Read/Write Permissions to all user data and User Management.
+- **POS:** Read/Write Permissions to only own data.
+- **USER:** Read Permission to only own data.
 
 # List of Web Services:
 ## User Management:
