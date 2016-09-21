@@ -14,8 +14,21 @@
 
 http://192.169.196.162:8080/pos/users
 http://192.169.196.162:8080/pos/users/<user_name>
-http://192.169.196.162:8080/pos/users
-http://192.169.196.162:8080/pos/users
+http://192.169.196.162:8080/pos/users/id/<user_id>
+
+http://192.169.196.162:8080/pos/categories
+http://192.169.196.162:8080/pos/categories/<user_name>
+http://192.169.196.162:8080/pos/categories/<user_name>/<category_id>
+
+http://192.169.196.162:8080/pos/products
+http://192.169.196.162:8080/pos/products/<user_name>
+http://192.169.196.162:8080/pos/products/<user_name>/<product_id>
+
+http://192.169.196.162:8080/pos/stockdiary
+http://192.169.196.162:8080/pos/stockdiary/<user_name>
+http://192.169.196.162:8080/pos/stockdiary/<user_name>/<stock_id>
+
+
 
 {
 	"userId": "user_1",
