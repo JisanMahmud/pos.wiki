@@ -17,14 +17,18 @@
 
 # List of Web Services:
 ## User Management:
+### Get User Info:
 - **Url:** [GET] http://192.169.196.162:8080/pos/users
 - **Permission:** ADMIN
 - **Description:** Returns info of all users in json format. 
+
+***
 
 - **Url:** [GET] http://192.169.196.162:8080/pos/users/<user_name>
 - **Permission:** ADMIN
 - **Description:** Returns info of <user_name> in json format. 
 
+### Create New User:
 - **Url:** [PUT] http://192.169.196.162:8080/pos/users
 - **Permission:** ADMIN
 - **Description:** Creates a New User. New User data has to be passed in the following json format.
@@ -35,9 +39,12 @@
 	"userRole": "POS"
 } 
 
+### Delete User:
 - **Url:** [DELETE] http://192.169.196.162:8080/pos/users/<user_name>
 - **Permission:** ADMIN
 - **Description:** Delete User and all its corresponding user ids.
+
+***
 
 - **Url:** [DELETE] http://192.169.196.162:8080/pos/users/id/<user_id>
 - **Permission:** ADMIN
