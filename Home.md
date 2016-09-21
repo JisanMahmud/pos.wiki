@@ -10,9 +10,21 @@
 ## How to Test:
 - Use Postman as client to Test.
 
-## List of Web Services:
+## User Role:
+- ADMIN: Read/Write Permissions to all user data and User Management.
+- POS: Read/Write Permissions to only own data.
+- USER: Read Permission to only own data.
 
-http://192.169.196.162:8080/pos/users
+## List of Web Services:
+- User Management
+**Url:** [GET] http://192.169.196.162:8080/pos/users
+**Permission:** ADMIN
+**Description:** Returns info of all users in json format. 
+
+**Url:** [GET] http://192.169.196.162:8080/pos/users
+**Permission:** ADMIN
+**Description:** Returns info of all users in json format.
+
 http://192.169.196.162:8080/pos/users/<user_name>
 http://192.169.196.162:8080/pos/users/id/<user_id>
 
