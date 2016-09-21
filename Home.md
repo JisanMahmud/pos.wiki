@@ -88,23 +88,27 @@
 - **Description:** Can add new category to only own user account [determined by user_name]. Need to provide the category info in the correct json format. If [user_name] mismatches with the login user account, it will fail.
 
 ### Update Category Info:
-- **Url:** [PUT] http://192.169.196.162:8080/pos/categories/[user_name]
+- **Url:** [POST] http://192.169.196.162:8080/pos/categories/[user_name]
 - **Permission:** ADMIN
-- **Description:** Can add new category to any user account [determined by user_name]. Need to provide the category info in the following json format.
-{
-    "catShowName": true,
-    "id": "532b6d60-9ff7-47dc-8717-9b64c7f5a35f",
-    "image": "Test_Image",
-    "name": "Food",
-    "textTip": "Tool Tip",
-    "userId": 4
-}
+- **Description:** Can update category to any user account [determined by user_name]. Need to provide the category info in the above json format.
 
 ***
 
-- **Url:** [PUT] http://192.169.196.162:8080/pos/categories/[user_name]
+- **Url:** [POST] http://192.169.196.162:8080/pos/categories/[user_name]
 - **Permission:** POS
-- **Description:** Can add new category to only own user account [determined by user_name]. Need to provide the category info in the correct json format. If [user_name] mismatches with the login user account, it will fail.
+- **Description:** Can update category of only own user account [determined by user_name]. Need to provide the category info in the correct json format. All the fields in json format must be given. If [user_name] mismatches with the login user account, it will fail.
+
+### Delete Category:
+- **Url:** [DELETE] http://192.169.196.162:8080/pos/categories/[user_name]/[category_id]
+- **Permission:** ADMIN
+- **Description:** Can delete category of any user account [determined by user_name]. Need to provide the category id.
+
+***
+
+- **Url:** [POST] http://192.169.196.162:8080/pos/categories/[user_name]/[category_id]
+- **Permission:** POS
+- **Description:** Can delete category to only own user account [determined by user_name]. Need to provide the category id. If [user_name] mismatches with the login user account, it will fail.
+
 
 
 http://192.169.196.162:8080/pos/categories
