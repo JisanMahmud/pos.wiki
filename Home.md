@@ -68,7 +68,7 @@
 - **Permission:** POS, USER
 - **Description:** Get all category info from from own account in json format. If the [user_name] mismatches with the login user account, it will return nothing
 
-### Addming New Category:
+### Add New Category:
 - **Url:** [PUT] http://192.169.196.162:8080/pos/categories/[user_name]
 - **Permission:** ADMIN
 - **Description:** Can add new category to any user account [determined by user_name]. Need to provide the category info in the following json format.
@@ -90,7 +90,7 @@
 ### Update Category Info:
 - **Url:** [POST] http://192.169.196.162:8080/pos/categories/[user_name]
 - **Permission:** ADMIN
-- **Description:** Can update category to any user account [determined by user_name]. Need to provide the category info in the above json format.
+- **Description:** Can update category to any user account [determined by user_name]. Need to provide the category info in the above json format. All the fields in json format must be given.
 
 ***
 
@@ -105,9 +105,87 @@
 
 ***
 
-- **Url:** [POST] http://192.169.196.162:8080/pos/categories/[user_name]/[category_id]
+- **Url:** [DELETE] http://192.169.196.162:8080/pos/categories/[user_name]/[category_id]
 - **Permission:** POS
-- **Description:** Can delete category to only own user account [determined by user_name]. Need to provide the category id. If [user_name] mismatches with the login user account, it will fail.
+- **Description:** Can delete category of only own user account [determined by user_name]. Need to provide the category id. If [user_name] mismatches with the login user account, it will fail.
+
+## Product Management:
+### Get Product Info:
+- **Url:** [GET] http://192.169.196.162:8080/pos/products
+- **Permission:** ADMIN
+- **Description:** Get all product info from all users in json format.
+
+***
+
+- **Url:** [GET] http://192.169.196.162:8080/pos/products/[user_name]
+- **Permission:** ADMIN
+- **Description:** Get all product info from own account in json format. Admin can view any user's product info.
+
+***
+
+- **Url:** [GET] http://192.169.196.162:8080/pos/products/[user_name]
+- **Permission:** POS, USER
+- **Description:** Get all product info from own account in json format. If the [user_name] mismatches with the login user account, it will return nothing
+
+### Add New Product:
+- **Url:** [PUT] http://192.169.196.162:8080/pos/products/[user_name]
+- **Permission:** ADMIN
+- **Description:** Can add new product to any user account [determined by user_name]. Need to provide the product info in the following json format.
+{
+    "category": "532b6d60-9ff7-47dc-8717-9b64c7f5a35f",
+    "code": "Product",
+    "codetype": "None",
+    "display": "<html>Rice",
+    "id": "23ce9871-b0ba-40ae-986b-62df442d69df",
+    "image": "Test_Image",
+    "isVPrice": false,
+    "isVerpatrib": false,
+    "iscom": false,
+    "kitchen": false,
+    "name": "Rice",
+    "priceBuy": 140,
+    "priceSell": 200,
+    "printkb": false,
+    "reference": "Product",
+    "scale": false,
+    "sendStatus": false,
+    "service": false,
+    "stockCost": 0,
+    "stockVolume": 0,
+    "stockunits": 0,
+    "taxcat": "000",
+    "textTip": "tool tip",
+    "userId": 4,
+    "warranty": false
+}
+
+***
+
+- **Url:** [PUT] http://192.169.196.162:8080/pos/products/[user_name]
+- **Permission:** POS
+- **Description:** Can add new product to only own user account [determined by user_name]. Need to provide the product info in the correct json format. If [user_name] mismatches with the login user account, it will fail.
+
+### Update Product Info:
+- **Url:** [POST] http://192.169.196.162:8080/pos/products/[user_name]
+- **Permission:** ADMIN
+- **Description:** Can update product of any user account [determined by user_name]. Need to provide the product info in the above json format. All the fields in json format must be given.
+
+***
+
+- **Url:** [POST] http://192.169.196.162:8080/pos/products/[user_name]
+- **Permission:** POS
+- **Description:** Can update product of only own user account [determined by user_name]. Need to provide the product info in the correct json format. All the fields in json format must be given. If [user_name] mismatches with the login user account, it will fail.
+
+### Delete Product:
+- **Url:** [DELETE] http://192.169.196.162:8080/pos/products/[user_name]/[category_id]
+- **Permission:** ADMIN
+- **Description:** Can delete product of any user account [determined by user_name]. Need to provide the product id.
+
+***
+
+- **Url:** [DELETE] http://192.169.196.162:8080/pos/products/[user_name]/[category_id]
+- **Permission:** POS
+- **Description:** Can delete product to only own user account [determined by user_name]. Need to provide the product id. If [user_name] mismatches with the login user account, it will fail.
 
 
 
