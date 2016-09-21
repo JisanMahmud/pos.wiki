@@ -4,9 +4,6 @@
 - Clone the project.
 - Export the project into WAR file.
 
-# How to Deploy to Server:
-
-
 # How to Test:
 - Use Postman as client to Test.
 
