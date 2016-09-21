@@ -16,7 +16,7 @@
 - USER: Read Permission to only own data.
 
 ## List of Web Services:
-- User Management
+User Management:
 **Url:** [GET] http://192.169.196.162:8080/pos/users
 **Permission:** ADMIN
 **Description:** Returns info of all users in json format. 
