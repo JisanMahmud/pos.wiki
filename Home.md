@@ -16,6 +16,10 @@ To access the POS services, user account is must. A user account can have multip
 - **POS:** Read/Write Permissions to only own data.
 - **USER:** Read Permission to only own data.
 
+## Server Admin Account:
+- **ID:** super_admin
+- **PASSWORD:** onlyne@admin
+
 # List of Web Services:
 ## User Management:
 ### Get User Info:
