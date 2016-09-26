@@ -4,6 +4,20 @@
 - Clone the project.
 - Export the project into WAR file.
 
+# How to Deploy:
+- Login to 192.169.196.162.
+- Login as root user [sudo su].
+- Go to root directory [cd /]
+- create a file named onlyne.config [It will be used for the sql server config file]
+- Fill up the config file with following data
+>        - DB_URL=jdbc:mysql://localhost:3306/onlynepos
+>        - DB_USER_NAME=onlynepos
+>        - DB_PASS=onlynepos
+- Stop Tomcat [tomcat stop]
+- Go to /usr/share/tomcat/webapps/ and remove all files.
+- Copy the pos.war file into the directory.
+- Start Tomcat [tomcat start]
+
 # How to Test:
 - Use Postman as client to Test.
 
