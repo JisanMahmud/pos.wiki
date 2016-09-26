@@ -38,8 +38,8 @@ To access the POS services, user account is must. A user account can have multip
 - **Permission:** ADMIN
 - **Description:** Creates a New User. New User data has to be passed in the following json format.
 {
-	"userId": "user_1",
-	"userName": "Customer_1",
+	"userId": "Test_User_1",
+	"userName": "Test_User",
 	"userPassword": "",
 	"userRole": "POS"
 } 
