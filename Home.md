@@ -8,11 +8,11 @@
 - Login to 192.169.196.162.
 - Login as root user [sudo su].
 - Go to root directory [cd /]
-- create a file named onlyne.config [It will be used for the sql server config file]
-- Fill up the config file with following data
-        - DB_URL=jdbc:mysql://localhost:3306/onlynepos
-        - DB_USER_NAME=onlynepos
-        - DB_PASS=onlynepos
+- Create a file named onlyne.config [It will be used for the sql server config file]
+- Fill up the following data with new line [DB_URL, DB_USER_NAME, and DB_PASS must be in new line. Ohterwise it won't work.]
+- DB_URL=jdbc:mysql://localhost:3306/onlynepos
+- DB_USER_NAME=onlynepos
+- DB_PASS=onlynepos
 - Stop Tomcat [tomcat stop]
 - Go to /usr/share/tomcat/webapps/ and remove all files.
 - Copy the pos.war file into the directory.
